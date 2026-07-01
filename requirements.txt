@@ -1,0 +1,14 @@
+# Feel free to add your Python dependencies below. For formatting guidelines, see:
+# https://pip.pypa.io/en/latest/reference/requirements-file-format/
+
+apify < 4.0.0
+instaloader
+yt-dlp
+beautifulsoup4
+moviepy
+selenium
+webdriver-manager
+google-generativeai
+lxml
+requests
+Pillow

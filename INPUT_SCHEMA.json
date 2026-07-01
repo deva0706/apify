@@ -1,0 +1,43 @@
+{
+    "title": "Unified Scraper Input",
+    "type": "object",
+    "schemaVersion": 1,
+    "properties": {
+        "url": {
+            "title": "Target URL",
+            "type": "string",
+            "description": "The URL of the social media post to scrape.",
+            "editor": "textfield"
+        },
+        "geminiApiKey": {
+            "title": "Gemini API Key",
+            "type": "string",
+            "description": "API Key for Google Gemini (for transcription).",
+            "editor": "textfield",
+            "isSecret": true
+        },
+        "cookies": {
+            "title": "Cookies (Netscape or JSON)",
+            "type": "string",
+            "description": "Cookies for bypassing login/age restrictions. Accepts either Netscape cookie-file format OR a JSON array of cookie objects (browser-export format with name/value/domain/path/expirationDate/secure). The actor auto-detects the format.",
+            "editor": "textarea",
+            "isSecret": true
+        },
+        "proxyConfiguration": {
+            "title": "Proxy Configuration",
+            "type": "object",
+            "description": "Select proxies to be used by the actor. RESIDENTIAL proxies are highly recommended for Instagram/LinkedIn to avoid blocking.",
+            "editor": "proxy",
+            "default": {
+                "useApifyProxy": true,
+                "apifyProxyGroups": [
+                    "RESIDENTIAL"
+                ]
+            }
+        }
+    },
+    "required": [
+        "url",
+        "geminiApiKey"
+    ]
+}
